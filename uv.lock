@@ -693,7 +693,6 @@ requires-dist = [
     { name = "alembic", specifier = ">=1.16.4" },
     { name = "bson", specifier = ">=0.5.10" },
     { name = "fastapi", extras = ["standard"], specifier = ">=0.116.1" },
-    { name = "psycopg2-binary" },
     { name = "psycopg2-binary", specifier = ">=2.9.10" },
     { name = "pydantic-settings", specifier = ">=2.10.1" },
     { name = "ruff", specifier = ">=0.12.7" },
