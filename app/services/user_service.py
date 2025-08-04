@@ -13,8 +13,8 @@ def create_user(db_session: Session, user: UserCreate):
     return new_user
 
 
-def get_user_by_id(db_session: Session, user_id: str):
-    return db_session.get(User, user_id)
+def get_user(db_session: Session, user_id: str):
+    return db_session.exec(select(User).where(User.id == user_id)).first()
 
 
 def get_users(db_session: Session):

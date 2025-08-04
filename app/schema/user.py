@@ -1,13 +1,16 @@
-from pydantic import BaseModel
+from sqlmodel import SQLModel
+
+from app.models.database import Post
 
 
-class UserCreate(BaseModel):
+class UserCreate(SQLModel):
     full_name: str
     email: str
     password: str
 
 
-class UserRead(BaseModel):
+class UserRead(SQLModel):
     id: str
     full_name: str
     email: str
+    posts: list["Post"] = []
